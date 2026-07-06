@@ -1,0 +1,2 @@
+# Este proyecto utiliza exclusivamente la biblioteca estándar de Python (Tkinter).
+# No se requieren dependencias externas de pip para su ejecución básica.

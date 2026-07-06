@@ -1,0 +1,18 @@
+# Entornos virtuales locales (Evita subir librerías pesadas)
+.venv/
+venv/
+ENV/
+env/
+
+# Configuraciones de PyCharm (Evita subir configuraciones de tu PC local)
+.idea/
+
+# Caché de ejecución de Python (Archivos compilados temporales)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos temporales del Sistema Operativo
+.DS_Store
+Thumbs.db
